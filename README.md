@@ -4,6 +4,12 @@ Tu planuje się materiały: klient, konta, plik i osobny opis dla każdego miejs
 
 ![Logowanie](images/studio.png)
 
+## Pulpit
+
+Na wejściu widać, czy ten tydzień ma już publikacje, ile rzeczy czeka na uwagę, na akceptację i ile poszło w ostatnich 30 dniach.
+
+![Pulpit](images/pulpit.png)
+
 ## Klienci
 
 Każda karta to firma i jej profile. Widać, ile publikacji jest zaplanowanych i ile czeka na uwagę. Z karty przechodzi się do panelu klienta albo do nowej publikacji.
@@ -21,6 +27,12 @@ Jeden kalendarz na wszystkie marki. Wpis to jedna platforma: miniatura, klient, 
 Tu leżą materiały, historia publikacji, wersje robocze oraz linki i statusy. Pusty widok prosi o wgranie filmu albo zdjęcia.
 
 ![Biblioteka](images/biblioteka.png)
+
+## Komentarze
+
+Studio co kilka minut pobiera nowe komentarze z Instagrama i Facebooka i proponuje odpowiedź. Na listę trafia dopiero po zatwierdzeniu. Da się odfiltrować rzeczy do zatwierdzenia, wysłane i pominięte.
+
+![Komentarze](images/komentarze.png)
 
 ## Akceptacja
 
